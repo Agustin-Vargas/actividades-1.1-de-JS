@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 7</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        p {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Práctica 7: Día de la Semana con Switch</h2>
+    <p>
+        Utilizar la estructura switch.<br><br>
+        Instrucciones<br><br>
+        Mostrar el nombre del día según un número.<br><br>
+
+        1 → Lunes<br>
+        2 → Martes<br>
+        3 → Miércoles<br>
+        4 → Jueves<br>
+        5 → Viernes<br>
+        6 → Sábado<br>
+        7 → Domingo
+    </p>
+
+    <P>Abre la consola del navegador (F12) para ver la salida de los datos</P>
+    
+    <script>
+        // se le pide al usuario un numero del 1 al 7
+        let dia = parseInt(prompt("ingrese un numero del 1 al 7"));
+
+        // variable donde se guardara el resultado
+        let resultado = "";
+
+        // estructura switch para determinar el dia de la semana
+        switch (dia) {
+            case 1:
+                resultado = "Lunes";
+                break;
+            case 2:
+                resultado = "Martes";
+                break;
+            case 3:
+                resultado = "Miercoles";
+                break;
+            case 4:
+                resultado = "Jueves";
+                break;
+            case 5:
+                resultado = "Viernes";
+                break;
+            case 6:
+                resultado = "Sabado";
+                break;
+            case 7:
+                resultado = "Domingo";
+                break;
+            default:
+                resultado = "numero no valido";
+        }
+
+        // lo que se montrara en consola
+        console.log("dia seleccionado: " + resultado );
+    </script>
+</body>
+</html>

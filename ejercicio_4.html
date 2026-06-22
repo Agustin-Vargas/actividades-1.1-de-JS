@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+    
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        
+        p {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h2>Práctica 4: Cálculo de Edad</h2>
+
+    <p>
+        Aplicar variables y operadores. <br> <br>
+        Instrucciones <br> <br>
+        
+        1. Crear una variable con el año actual.<br>
+        2. Crear una variable con el año de nacimiento.<br>
+        3. Calcular la edad.<br>
+    </p>
+
+    <P>Abre la consola del navegador (F12) para ver la salida de los datos</P>
+
+    <script>
+
+        // variable con el año actual
+        let añoactual = 2026;
+
+        // variable con el año de nacimiento
+        let nacimiento = prompt ("ingrese el año de su nacimiento");
+
+        // calcular la edad
+        let edad = añoactual - nacimiento;
+
+        // lo que se montrara en consola
+        console.log(`Año actual: ${añoactual}`);
+        console.log(`Nacimiento: ${nacimiento}`);
+        console.log(`Edad: ${edad} años`);
+    </script>
+
+</body>
+</html>

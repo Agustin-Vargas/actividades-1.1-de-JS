@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        p {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h2>Práctica 9: Números Pares</h2>
+
+    <p>
+        Utilizar ciclos.<br>
+        Instrucciones<br>
+        Mostrar todos los números pares del 1 al 100.<br>
+    </p>
+
+    <P>Abre la consola del navegador (F12) para ver la salida de los datos</P>
+
+    <!--evaluar uno a uno los numeros del 1 al 100 para identificar y 
+    mostrar los pares mediante la condición for-->
+
+    <script>
+        console.log("numeros pares del 1 al 100:");
+
+        // se inicio en 2 porque es el primer par y luego se suma 2 en cada vuelta 
+        // que de (i += 2) hasta llegar a 100
+        for (let i = 2; i <= 100; i += 2) {
+            console.log(i);
+        }
+    </script>
+
+</body>
+</html>

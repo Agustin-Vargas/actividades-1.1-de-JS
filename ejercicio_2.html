@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        p {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+    </style>
+
+</head>
+<body>
+    
+    <h2>Práctica 2: Operaciones Matemáticas</h2>
+
+    <p>
+        Crear dos variables numéricas. <br> <br>
+        Realizar: <br>
+        - Suma <br>
+        - Resta <br>
+        - Multiplicación <br>
+        - División <br>
+        - Módulo <br> 
+    </p>
+    
+    <P>Abre la consola del navegador (F12) para ver la salida de los datos</P>
+
+    <script>
+        // pedir los 2 numeros al usuario
+        let numero1 = Number(prompt("Ingrese el primer numero:"));
+        let numero2 = Number(prompt("Ingrese el segundo numero:"));
+
+        // las operaciones
+        let suma = numero1 + numero2;
+        let resta = numero1 - numero2;
+        let multiplicacion = numero1 * numero2;
+        let division = numero1 / numero2;
+        let modulo = numero1 % numero2;
+
+        // lo que se montrara en consola
+        console.log("Número 1:", numero1);
+        console.log("Número 2:", numero2);
+        console.log("Suma:", suma);
+        console.log("Resta:", resta);
+        console.log("Multiplicación:", multiplicacion);
+        console.log("División:", division);
+        console.log("Módulo:", modulo);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 10</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        p {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h2>Práctica 10</h2>    
+    <p>
+        Crear un programa que: <br>
+        1. Declare un arreglo con 5 notas.<br>
+        2. Calcule el promedio.<br>
+        3. Determine si el estudiante:<br>
+        - Aprueba<br>
+        - Reprueba<br>
+    </p>
+
+    <p>
+        4. Muestre:<br>
+        - Todas las notas<br>
+        - Promedio<br>
+        - Resultado final
+    </p>
+    
+    <P>Abre la consola del navegador (F12) para ver la salida de los datos</P>
+
+    <script>
+        // arreglo para guardar las 5 notas
+        let notas = [];
+
+        // variable para acumular la suma de las 5 notas
+        let suma = 0;
+
+        // pedir las 5 notas al usuario
+        for (let i = 0; i < 5; i++) {
+            let nota = parseFloat(prompt("ingrese la nota #" + (i + 1)));
+            notas.push(nota);
+            suma += nota;
+        }
+
+        // calcular el promedio de las notas
+        let promedio = suma / notas.length;
+
+        // determinar si el estudiante aprueba o reprueba 
+        let estado;
+
+        if (promedio >= 70) {
+            estado = "APROBADO";
+        } else {
+            estado = "REPROBADO";
+        }
+
+        // mostrar el resultado
+        console.log("notas ingresadas:");
+
+        for (let i = 0; i < notas.length; i++) {
+            console.log(notas[i]);
+        }
+
+        console.log("Promedio: " + promedio);
+        console.log("Estado: " + estado);
+
+    </script>
+    
+</body>
+</html>

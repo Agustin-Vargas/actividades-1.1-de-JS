@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 6</title>
+    
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        p {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Práctica 6: Sistema de Calificaciones</h2>
+
+    <p>
+        Aplicar condicionales. <br><br>
+        Instrucciones<br><br>
+
+        Crear un programa que determine:<br><br>
+        90 - 100 → A<br>
+        80 - 89 → B<br>
+        70 - 79 → C<br>
+        60 - 69 → D<br>
+        Menos de 60 → F
+    </p>
+
+    <P>Abre la consola del navegador (F12) para ver la salida de los datos</P>
+
+    <!--se le esta pidiendo una nota al usuario y utilizando condiciones para convertirla 
+    en una calificación (A, B, C, D o F) según su rango de la nota.-->
+
+    <script>
+         //variable con la nota a evaluar
+        let nota = prompt("ingrese la nota");
+        let resultado = "";
+
+        // determinar la calificación usando condiciones anidados
+        if (nota >= 90 && nota <= 100) {
+            resultado = "A";
+        } else if (nota >= 80 && nota <= 89) {
+            resultado = "B";
+        } else if (nota >= 70 && nota <= 79) {
+            resultado = "C";
+        } else if (nota >= 60 && nota <= 69) {
+            resultado = "D";
+        } else if (nota >= 0 && nota < 60) {
+            resultado = "F";
+        } else {
+            resultado = "Nota no valida"; 
+            // por si la nota es menor a 0 o mayor a 100
+        }
+
+        // lo que se montrara en consola
+        console.log(`Nota: ${nota}`);
+        console.log(`Resultado: ${resultado}`);
+    </script>
+    
+</body>
+</html>
